@@ -21,5 +21,13 @@ export default function Button({
     void children
     void variant
     void disabled
-    return <div>Button kommer här</div>
+    return (
+        <button
+            type="button"
+            disabled={disabled}
+            className={`${styles.knapp} ${styles[variant]}`}
+        >
+            Låna
+        </button>
+    )
 }
